@@ -89,14 +89,21 @@ const ROUTES = [
     title: 'Privacy Policy',
     description: 'AppCatalyst privacy policy. Learn how we collect, use, and protect your data across our applications.',
     h1: 'Privacy Policy',
-    body: 'AppCatalyst privacy policy. How we collect, use, and protect user data across our applications and services. Google user data: A business that uses our office software, Elevated Dispatch, can connect its Google Business Profile. We ask for the business.manage permission. We use the listing name, address, hours, rating, reviews and posts. We do not sell it, use it for ads, share it with data brokers or use it to train AI models. App Catalyst LLC\'s use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.',
+    body: 'AppCatalyst privacy policy. How we collect, use, and protect user data across our applications and services. Text messaging (SMS): No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties. Google user data: A business that uses our office software, Elevated Dispatch, can connect its Google Business Profile. We ask for the business.manage permission. We use the listing name, address, hours, rating, reviews and posts. We do not sell it, use it for ads, share it with data brokers or use it to train AI models. App Catalyst LLC\'s use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.',
   },
   {
     path: '/terms',
     title: 'Terms and Conditions',
     description: 'AppCatalyst terms and conditions for use of our applications and services.',
     h1: 'Terms and Conditions',
-    body: 'AppCatalyst terms and conditions for use of our applications and services.',
+    body: 'AppCatalyst terms and conditions for use of our applications and services. SMS terms: message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help. Contact chase@appcatalyst.org.',
+  },
+  {
+    path: '/sms',
+    title: 'Text Message Consent',
+    description: 'How customers opt in to receive text messages from businesses that use App Catalyst field-service software.',
+    h1: 'Text message consent',
+    body: 'Customers opt in by checking an unchecked box on the booking form, verbally when calling the business, or by texting the business first. Message frequency varies. Msg & data rates may apply. Reply STOP to opt out, HELP for help. Consent is not a condition of purchase.',
   },
   {
     path: '/csae-policy',
@@ -267,7 +274,7 @@ function buildJsonLd(route) {
 // without depending on JS execution.
 function buildSiteNav() {
   const links = ROUTES
-    .filter((r) => !['/privacy', '/terms', '/csae-policy', '/pwa'].includes(r.path))
+    .filter((r) => !['/privacy', '/terms', '/sms', '/csae-policy', '/pwa'].includes(r.path))
     .map((r) => `<a href="${BASE_URL}${r.path === '/' ? '' : r.path}">${escape(r.h1)}</a>`);
   return `<nav aria-label="Site map">${links.join(' · ')}</nav>`;
 }

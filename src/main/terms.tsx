@@ -58,6 +58,14 @@ To the fullest extent permitted by law, App Catalyst LLC shall not be liable for
 Our total liability for any claim related to the application shall not exceed the amount you paid us in the 12 months preceding the claim.`
     },
     {
+      title: 'SMS Terms',
+      content: `App Catalyst LLC provides field-service office software to service businesses. Through that software, businesses send text messages to their customers, including job confirmations, technician on-the-way notices, estimate and invoice links, and replies to customer questions (customer care, account notifications, and delivery notifications).
+
+Message frequency varies. Message and data rates may apply. Reply STOP at any time to opt out, or HELP for help. For help, contact chase@appcatalyst.org.
+
+Carriers are not liable for delayed or undelivered messages. Consent to receive text messages is not a condition of purchase. See our Privacy Policy at appcatalyst.org/privacy and how customers opt in at appcatalyst.org/sms.`
+    },
+    {
       title: 'Termination',
       content: `We may suspend or terminate your access to the application at any time, with or without cause, and with or without notice. Upon termination, your right to use the application ceases immediately. Provisions that by their nature should survive termination will remain in effect.`
     },
@@ -163,7 +171,7 @@ Costa Mesa, CA`
           color: '#666666',
           marginTop: '12px'
         }}>
-          Effective Date: March 18, 2026
+          Effective Date: November 28, 2026
         </p>
       </div>
 

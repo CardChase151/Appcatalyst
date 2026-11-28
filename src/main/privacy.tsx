@@ -64,6 +64,14 @@ We encourage you to review the privacy policies of these services.`
 While we take reasonable measures to protect your data, no method of electronic transmission or storage is 100% secure.`
     },
     {
+      title: 'Text Messaging (SMS)',
+      content: `We collect mobile phone numbers that customers give us when they book an appointment with, or contact, a business that uses our field-service office software. We use these numbers only to send the text messages the customer asked for, such as job confirmations, technician on-the-way notices, estimate and invoice links, and replies to questions.
+
+No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties.
+
+Reply STOP to any text to opt out, or HELP for help. See our Terms and Conditions and the Text message consent page for details.`
+    },
+    {
       title: 'Google user data',
       content: <>{`A business that uses our office software, Elevated Dispatch, can connect its Google Business Profile. The business owner chooses this, and Google asks them to approve it. Elevated Sitez is a product of App Catalyst LLC, so Google's approval screen says App Catalyst. We ask for the business.manage permission.
 
