@@ -89,7 +89,7 @@ const ROUTES = [
     title: 'Privacy Policy',
     description: 'AppCatalyst privacy policy. Learn how we collect, use, and protect your data across our applications.',
     h1: 'Privacy Policy',
-    body: 'AppCatalyst privacy policy. How we collect, use, and protect user data across our applications and services.',
+    body: 'AppCatalyst privacy policy. How we collect, use, and protect user data across our applications and services. Google user data: A business that uses our office software, Elevated Dispatch, can connect its Google Business Profile. We ask for the business.manage permission. We use the listing name, address, hours, rating, reviews and posts. We do not sell it, use it for ads, share it with data brokers or use it to train AI models. App Catalyst LLC\'s use and transfer of information received from Google APIs to any other app will adhere to the Google API Services User Data Policy, including the Limited Use requirements.',
   },
   {
     path: '/terms',
@@ -321,7 +321,8 @@ function prerender(template, route) {
   // site-map of links so bots that don't run JS (and Google's first-pass
   // crawl) see unique content AND can discover every other page.
   const siteNav = buildSiteNav();
-  const noscriptHtml = `<noscript><div style="max-width:800px;margin:0 auto;padding:40px 20px;font-family:-apple-system,sans-serif;color:#333"><h1>${escape(route.h1)}</h1><p>${escape(route.body)}</p>${siteNav}</div></noscript>`;
+  const productLine = `<p>Elevated Sitez is a product of App Catalyst LLC. <a href="${BASE_URL}/privacy">Privacy</a> <a href="${BASE_URL}/terms">Terms</a></p>`;
+  const noscriptHtml = `<noscript><div style="max-width:800px;margin:0 auto;padding:40px 20px;font-family:-apple-system,sans-serif;color:#333"><h1>${escape(route.h1)}</h1><p>${escape(route.body)}</p>${siteNav}${productLine}</div></noscript>`;
   html = html.replace(/<noscript>[\s\S]*?<\/noscript>/, noscriptHtml);
 
   return html;

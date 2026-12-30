@@ -10,7 +10,9 @@ function Privacy() {
   const isPWA = window.matchMedia('(display-mode: standalone)').matches;
   const isMobile = window.innerWidth <= 768;
 
-  const sections = [
+  const linkStyle = { color: '#FFFFFF', textDecoration: 'underline', overflowWrap: 'anywhere' as const };
+
+  const sections: { title: string; content: React.ReactNode }[] = [
     {
       title: 'Information We Collect',
       content: `We collect minimal information necessary to provide our services. This may include:
@@ -60,6 +62,18 @@ We encourage you to review the privacy policies of these services.`
 - Regular security updates and dependency monitoring
 
 While we take reasonable measures to protect your data, no method of electronic transmission or storage is 100% secure.`
+    },
+    {
+      title: 'Google user data',
+      content: <>{`A business that uses our office software, Elevated Dispatch, can connect its Google Business Profile. The business owner chooses this, and Google asks them to approve it. Elevated Sitez is a product of App Catalyst LLC, so Google's approval screen says App Catalyst. We ask for the business.manage permission.
+
+What we use: the listing name, address, hours, rating, reviews and posts.
+
+What we do with it: we show it in the business's own office and on its own website. When someone the business allows presses the button, we also send their review replies, posts and hours to Google. That is the only use. We do not sell it, use it for ads, share it with data brokers or use it to train AI models. People do not read it, except to fix a problem the business asks us to look at, or if the law requires it.
+
+App Catalyst LLC's use and transfer of information received from Google APIs to any other app will adhere to the `}<a href="https://developers.google.com/terms/api-services-user-data-policy" style={linkStyle}>Google API Services User Data Policy</a>{`, including the Limited Use requirements.
+
+How to disconnect: press Disconnect in the office. You can also remove our access at any time at `}<a href="https://myaccount.google.com/permissions" style={linkStyle}>myaccount.google.com/permissions</a>{`. When you disconnect in the office, we cancel our access and delete the saved sign-in key and listing details. Hours or ratings already on your website stay until you change them, or you can ask us to delete them.`}</>
     },
     {
       title: 'Your Rights',
@@ -191,7 +205,7 @@ Chase Kellis`
           color: '#666666',
           marginTop: '12px'
         }}>
-          Effective Date: February 13, 2026
+          Effective Date: December 29, 2026
         </p>
       </div>
 

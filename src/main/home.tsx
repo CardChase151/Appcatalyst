@@ -1,9 +1,23 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import { Bell, Info, X } from 'lucide-react';
 import BottomBar from '../menu/bottombar';
 import SEO from '../components/SEO';
+
+function ProductLine() {
+  const linkStyle = { color: '#999999', textDecoration: 'underline' };
+  return (
+    <p style={{ margin: 0, fontSize: '12px', lineHeight: '1.8', color: '#666666', textAlign: 'center' }}>
+      Elevated Sitez is a product of App Catalyst LLC.{' '}
+      <span style={{ whiteSpace: 'nowrap' }}>
+        <Link to="/privacy" style={linkStyle}>Privacy</Link>
+        {' \u00b7 '}
+        <Link to="/terms" style={linkStyle}>Terms</Link>
+      </span>
+    </p>
+  );
+}
 
 function Home() {
   const navigate = useNavigate();
@@ -250,6 +264,9 @@ function Home() {
           }}>
             {isPWA ? 'Enjoying the app experience!' : isDesktop ? 'Click to explore my portfolio' : 'Click to explore my portfolio'}
           </p>
+          <div style={{ position: 'absolute', left: '20px', right: '20px', bottom: 'max(env(safe-area-inset-bottom), 24px)' }}>
+            <ProductLine />
+          </div>
         </div>
       )}
 
@@ -590,11 +607,9 @@ function Home() {
         </div>
       </div>
 
-      {/* Spacer for mobile to add padding below profile image */}
-      <div style={{
-        height: window.innerWidth <= 768 ? '100px' : '0',
-        backgroundColor: '#000000'
-      }}></div>
+      <div style={{ padding: '32px 0 100px 0' }}>
+        <ProductLine />
+      </div>
 
       <style>{`
         @keyframes breathe {
